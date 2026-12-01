@@ -66,7 +66,7 @@ All these values seem "low enough", but let's compare them using a 1 Hertz CPU:
 - SSD: 1 day
 
 The next time you say to yourself "oh cool XYZ only took a couple of minutes",
-think about how many centuries have past for a computer. It's insane.
+think about how many centuries have passed for a computer. It's insane.
 
 * FML #3
 :PROPERTIES:
@@ -100,7 +100,7 @@ Java. Obviously.
 Time flies when you love Mondays. Welcome to FML #4!
 
 In the old times backup tools differentiated between "full" and "incremental"
-backups in order to safe space. Nowadays newer tools such as restic or borg use
+backups in order to save space. Nowadays newer tools such as restic or borg use
 deduplication techniques to unify these backups into a single
 directory/repository. In a way every backup is now full and incremental at the
 same time.
@@ -161,7 +161,7 @@ Happy New Monday!
 
 I got a treat for you if your new year resolutions include "building something
 very nerdy": [[https://craftinginterpreters.com/][Crafting Interpreters]] is a book about building your own programming
-language. It's a great read and the online version is free ! Last year the book
+language. It's a great read and the online version is free! Last year the book
 inspired me to write my own command line parser. It's a much more narrow, but
 also interesting challenge.
 
@@ -252,12 +252,12 @@ below... bugs in [[https://www.deconstructconf.com/2019/dan-luu-files][file syst
 
 Happy Monday!
 
-Last week we talked about how spooky file systems are. Good think that we can
+Last week we talked about how spooky file systems are. Good thing that we can
 still rely on our trusty old friend the database, right? ... right?
 
 Watch [[https://www.youtube.com/watch?v=5ZjhNTM8XU8][Martin Kleppmann]] talk about ACID and how that term is more or less just
 marketing slang without any real meaning. My favorite bits from this talk: Hope
-that your red cross organization does not use Oracle Do you know the default
+that your red cross organization does not use Oracle. Do you know the default
 isolation level of your database and what kind of read or write race conditions
 that can cause? Very spooky!
 
@@ -271,7 +271,7 @@ book!
 
 Oh Monday, how have I missed you!
 
-Last week we told our self horror stories about transaction. Let's go a level
+Last week we told ourselves horror stories about transactions. Let's go a level
 deeper and talk about how buffered IO and fsync are fundamentally broken. Check
 out [[https://www.youtube.com/watch?v=sC1B3d9C_sI][this presentation]] about Tiger Beetle, a database that deals with financial
 transactions that was built from scratch. The coolest bit is the demo in the
@@ -285,7 +285,7 @@ cool. Very techy. Wow.
 :CUSTOM_ID: fml-17
 :END:
 
-I just got complains that FML #17 is missing. Sorry, I've lost sense of time
+I just got complaints that FML #17 is missing. Sorry, I've lost sense of time
 since Mondays are just so fantastic.
 
 The holy war between programming paradigms has been going on for all eternity.
@@ -336,7 +336,7 @@ has some bad news for you.
 :END:
 
 I'm happily married to a lovely wife, but as a grown man I still have my overly
-manly crushes on other man. One of them is Rich Hickey.
+manly crushes on other men. One of them is Rich Hickey.
 
 Rich used to be a C++/Java developer until the day he got fed up with writing
 the same programs over and over. He took a sabbatical (burning through his own

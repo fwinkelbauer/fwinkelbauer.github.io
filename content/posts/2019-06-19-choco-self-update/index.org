@@ -1,10 +1,10 @@
 #+TITLE: Creating a Self-Updating Chocolatey Package
 #+DATE: [2019-06-19]
 
-More and more applications ship with an automatic update mechanisms, which
+More and more applications ship with an automatic update mechanism, which
 downloads new versions of the application as soon as they are available. A
 command line option such as ~myapp.exe --update~ looks nice, but the update
-process is tricky, as we cannot simply replace the application while its
+process is tricky, as we cannot simply replace the application while it's
 running.
 
 A very minimalist approach, which can work for command line tools, relies on the

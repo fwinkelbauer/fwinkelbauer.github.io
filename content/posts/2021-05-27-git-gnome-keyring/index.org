@@ -12,7 +12,7 @@ configure Git to use one of these helpers. But this story wouldn't be about
 Linux if we could get away without running a ~make~ command. The directory
 ~/usr/share/doc/git/contrib/credential~ contains several helpers, including
 ~libsecret~ and ~gnome-keyring~. According to [[https://stackoverflow.com/questions/36585496/error-when-using-git-credential-helper-with-gnome-keyring-as-sudo][this]] StackOverflow post we should
-use ~libsecret~, so lets configure Git to use it:
+use ~libsecret~, so let's configure Git to use it:
 
 #+begin_src sh
 sudo apt-get install make gcc libsecret-1-0 libsecret-1-dev

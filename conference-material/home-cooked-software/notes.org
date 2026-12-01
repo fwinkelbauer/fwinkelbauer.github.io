@@ -68,7 +68,7 @@
 
 * Humble: I have no idea how computers work
 
-- How fast can ~chunykard~ go?
+- How fast can ~chunkyard~ go?
 - Approaches
   - Single core/thread
   - Use all cores

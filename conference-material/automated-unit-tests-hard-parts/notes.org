@@ -4,7 +4,7 @@
 
 - Hi, I'm Florian!
   - Software developer @ Intact GmbH
-- This content is can be found here
+- This content can be found here
   - https://florianwinkelbauer.com/notes/talks/
 
 * Tasks

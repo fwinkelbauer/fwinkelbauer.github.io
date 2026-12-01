@@ -18,8 +18,8 @@ use cases that I actually need.
 :CUSTOM_ID: example
 :END:
 
-One of Chunkyard's command is ~store~, which is used to create a snapshot/backup
-of a set of directories and/or files:
+One of Chunkyard's commands is ~store~, which is used to create a
+snapshot/backup of a set of directories and/or files:
 
 #+begin_src sh
 # Create a backup of a single directory
@@ -213,7 +213,7 @@ public sealed class StoreCommandParser : ICommandParser
 }
 #+end_src
 
-There are few things to note in the above snippet:
+There are a few things to note in the above snippet:
 
 - A parser contains all usage information
 - We are using ~out~ variables to capture parsed flags. A lot of developers
@@ -230,10 +230,10 @@ There are few things to note in the above snippet:
 :CUSTOM_ID: handling
 :END:
 
-The final part of this side-project is to perform the intend behind a command.
+The final part of this side-project is to perform the intent behind a command.
 In the beginning I wanted to solve this problem using a visitor pattern, but
 since I wanted the parsing code to be reusable between projects, I was not able
-pull this off. Instead I have settled on the following snippet:
+to pull this off. Instead I have settled on the following snippet:
 
 #+begin_src csharp
 public static class CommandHandler
@@ -280,4 +280,4 @@ public static class Program
 And we are done! While my own implementation is not as neat or feature rich as
 other solutions, I am happy with what I have created. A CLI parser is a much
 easier problem than writing a parser for your own language, but it still gave me
-plenty opportunities to experiment and learn.
+plenty of opportunities to experiment and learn.

@@ -32,7 +32,7 @@ well known package names), which made re-reading several resources pretty
 important. The [[https://reddit.com/r/emacs][/r/emacs]] subreddit has helped me a lot.
 
 I intentionally decided to start with a plain vanilla version of GNU Emacs so
-that I could start with the "original" way of how to use to editor. Pretty soon
+that I could start with the "original" way of how to use the editor. Pretty soon
 some aspects started to itch, which is where I either had to learn the "intended
 way" or I had to bring in some external packages (extensions).
 

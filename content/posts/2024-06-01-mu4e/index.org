@@ -4,7 +4,7 @@
 Alright. At some point in time any Emacs user wants to figure out how he or she
 can read and write mails using Emacs. Personally I'm not really a fan, but I'll
 give you a configuration that works with https://mailbox.org on Linux. It took
-me a lot of online searching and reading other peoples blog posts to stitch this
+me a lot of online searching and reading other people's blog posts to stitch this
 together, so maybe this will help another lost soul.
 
 Let's start with the OS setup. We need the package ~isync~ (which contains the

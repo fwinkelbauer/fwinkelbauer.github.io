@@ -44,12 +44,12 @@ linter, or archiving artifacts.
 
 Back when I found psake, the project did not have an active maintainer, which
 meant that at one point I could not use it with newer versions of MSBuild and
-Visual Studio. This lead me to Cake. Cake comes with a decent set of features
-and can get even better with all the available addins which extend the feature
-set even more. I even built my own addin for a version bumping CLI tool I used
-to develop. While the development was rather straightforward, I started to ask
-myself why if I am over-complicating things and why I don't just leverage CLI
-tools without any wrapper code.
+Visual Studio. This led me to Cake. Cake comes with a decent set of features and
+can get even better with all the available addins which extend the feature set
+even more. I even built my own addin for a version bumping CLI tool I used to
+develop. While the development was rather straightforward, I started to ask
+myself if I am over-complicating things and why I don't just leverage CLI tools
+without any wrapper code.
 
 * Back to Psake
 :PROPERTIES:

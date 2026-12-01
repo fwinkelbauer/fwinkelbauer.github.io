@@ -32,7 +32,7 @@ operations:
 - Every encrypted chunk will be stored in a content addressable storage using
   its SHA256 hash value
 
-In order the reconstruct the ~hello-world.txt~ file, we need to keep track of
+In order to reconstruct the ~hello-world.txt~ file, we need to keep track of
 several pieces of data:
 
 - Parameters to reproduce the 256 bit key

@@ -32,11 +32,11 @@ my chances to get accepted to other conferences.
 
 https://www.devopsdays.at
 
-The [[https://coding-community.at][Coding Comminuty Club Graz]] decided that we should finally have our very own
+The [[https://coding-community.at][Coding Community Club Graz]] decided that we should finally have our very own
 DevOpsDays and so they booted up this conference from scratch. I put together a
 unit-testing workshop in which we redesigned a small console application to make
 it testable in a nice and easy way. But my absolute favorite moment was the
-speakers dinner where I set next to [[https://de.wikipedia.org/wiki/Maria_Eichlseder][Maria Eichlseder]]. I told her about my backup
+speakers dinner where I sat next to [[https://de.wikipedia.org/wiki/Maria_Eichlseder][Maria Eichlseder]]. I told her about my backup
 tool and the cryptographic elements in it. I also confessed to her all the
 mistakes I made and we ended up reviewing tiny pieces of code on my phone. It
 ain't getting nerdier than that.
@@ -50,13 +50,13 @@ https://www.developer-world.de/ddc
 
 This was my biggest "catch" by far. DDC is a well known .NET conference in
 Germany and I had the honor to do the same testing workshop I just mentioned
-above, but in an extended fahsion. We had an open questions/discussions part at
-the end of the workshop and I was surprised how knowledgable and interested the
+above, but in an extended fashion. We had an open questions/discussions part at
+the end of the workshop and I was surprised how knowledgeable and interested the
 participants were. At one point I was wondering why they chose my workshop
 instead of some of the others, but I was told that it's sometimes nice to hear
-"stuff you already know" from a potential different point of view. I appreciate
-all the insights all of you gave me!
+"stuff you already know" from a potentially different point of view. I
+appreciate all the insights all of you gave me!
 
-DDC was also the first conference I attended alone. While intimating at first, I
-enjoyed speaking with participants, other speakers and of course the organizers
-themselves.
+DDC was also the first conference I attended alone. While intimidating at first,
+I enjoyed speaking with participants, other speakers and of course the
+organizers themselves.

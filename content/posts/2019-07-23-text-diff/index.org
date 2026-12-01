@@ -17,7 +17,7 @@ diffs of documents which are created in a collaborative fashion.
 #+end_src
 
 ~fill-paragraph~ looks decent, but it can create massive diffs which are hard to
-reason about. There are several questions on StackOverflow (such as [[https://emacs.stackexchange.com/questions/443/editing-files-with-one-sentence-per-line][this one]]
+reason about. There are several questions on StackOverflow (such as [[https://emacs.stackexchange.com/questions/443/editing-files-with-one-sentence-per-line][this one]])
 where people ask for a customized version of ~fill-paragraph~ which could format
 a piece of text, so that each sentence is put onto a new line. I've recently
 started to read the Emacs Lisp introduction tutorial (which ships with Emacs

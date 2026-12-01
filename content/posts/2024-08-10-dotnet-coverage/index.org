@@ -4,7 +4,7 @@
 Code coverage tools are a well known way to find untested code when working with
 automated tests. I have recently learned that these tools can also be used when
 performing manual tests. I know, it sounds obvious, but for some reason I have
-never even considered it. And it turns out that its incredible easy to do using
+never even considered it. And it turns out that it's incredibly easy to do using
 [[https://learn.microsoft.com/en-us/dotnet/core/additional-tools/dotnet-coverage][dotnet-coverage]]. The official repository contains a few sweet [[https://github.com/microsoft/codecoverage/blob/main/samples/Calculator/scenarios/scenario08/README.md][examples]].
 
 Here is another one:

@@ -12,9 +12,9 @@ few examples:
 - [[https://restic.net/][restic]]
 
 I'd love to see a distributed version control system (DVCS) which is based on
-CDC (which support for encryption and compression). So far, I have only found
-the [[https://sdleffler.github.io/][Attaca]] project, which seems to be unmaintained at the moment. I believe that
-a "CDC based Git clone" would offer some interesting possibilities. We could:
+CDC (with support for encryption and compression). So far, I have only found the
+[[https://sdleffler.github.io/][Attaca]] project, which seems to be unmaintained at the moment. I believe that a
+"CDC based Git clone" would offer some interesting possibilities. We could:
 
 - Keep track of our backups on our local system, while still being able to
   synchronize changes with one or more remote locations
@@ -41,7 +41,8 @@ Git uses four components to build its internal data structure:
   graph
 
 The major difference between Git and a CDC-based DVCS would be, that a single
-file might be split into one more chunks. This leaves us with two new problems:
+file might be split into one or more chunks. This leaves us with two new
+problems:
 
 - We have to keep track of which chunks make up a file
 - We need to do some additional work so that we re-gain features such as ~git diff~

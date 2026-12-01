@@ -1,8 +1,8 @@
 #+TITLE: My Emacs Journey 2019
 #+DATE: [2019-12-20]
 
-Let me start my saying that yes, I still use Emacs. What a surprise. In fact,
-Emacs is one of my most used tools besides other stables such as a browser. What
+Let me start by saying that yes, I still use Emacs. What a surprise. In fact,
+Emacs is one of my most used tools besides other staples such as a browser. What
 has changed though, is how I am using some aspects of this little editor.
 
 * What Has Not Changed
@@ -60,9 +60,9 @@ to some of these bindings, but I think it was worth the effort. And if I ever
 end up in a situation where I have to use a keyboard without an "Apps" key, I
 can still fallback to the "normal" keybindings.
 
-* Strong Stables
+* Strong Staples
 :PROPERTIES:
-:CUSTOM_ID: strong-stables
+:CUSTOM_ID: strong-staples
 :END:
 
 I'd like to make a quick shout out to some fantastic packages which I use

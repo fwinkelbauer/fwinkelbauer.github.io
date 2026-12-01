@@ -30,7 +30,7 @@ carry.
 
 To finish this off: Obviously, an Aeron is not the best chair in the history of
 mankind. Other (and more affordable) chairs exist, so get whatever you feel
-comfortable with. Keep in mind that sitting for long periods of times is
+comfortable with. Keep in mind that sitting for long periods of time is
 unhealthy, even if you have the most amazing chair. So try to get up often, take
 a walk, grab something to drink or just stare out the window while missing your
 glorious chair.
