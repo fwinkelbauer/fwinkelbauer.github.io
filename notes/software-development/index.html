@@ -246,7 +246,7 @@ Michael Nygard described his decision log structure in <a href="https://cognitec
 <h2 id="accelerate"><a href="#accelerate">Accelerate (Nicole Forsgren PhD, Jez Humble and Gene Kim)</a></h2>
 <div class="outline-text-2" id="text-accelerate">
 <p>
-The book outlines 24 capabilities that drive improvements software delivery
+The book outlines 24 capabilities that drive improvements in software delivery
 performance:
 </p>
 
@@ -531,7 +531,7 @@ become useful. "How can I make this better?"
 </p>
 
 <p>
-You are operating of instinct. You don't think about rules, you "just know".
+You are operating on instinct. You don't think about rules, you "just know".
 This is critical: You don't know how you come up with your decision.
 </p>
 </div>
@@ -625,7 +625,7 @@ ACID is more or less a marketing term, it isn't too precise.
 <p>
 Used to mean that your database is written to an archive tape. When tape bands
 fell out of fashion, durability was redefined as "fsync to disk". With the rise
-of distributed system, durability was redefined once more to mean replication.
+of distributed systems, durability was redefined once more to mean replication.
 </p>
 
 <p>
@@ -634,9 +634,9 @@ of distributed system, durability was redefined once more to mean replication.
 
 <ul class="org-ul">
 <li>This is not the same C as in the CAP theorem</li>
-<li>A database moves from one consistent state to the another through
-transactions. A consistent state is defined through integrity checks or
-invariants (e.g. the balance of an account cannot be negative)</li>
+<li>A database moves from one consistent state to another through transactions. A
+consistent state is defined through integrity checks or invariants (e.g. the
+balance of an account cannot be negative)</li>
 <li>It is a property of how the application uses the database, it is not a
 property of the database itself</li>
 </ul>
@@ -647,7 +647,7 @@ property of the database itself</li>
 
 <ul class="org-ul">
 <li>"All or nothing guarantee"</li>
-<li>It's about handling crashes/fault, not about concurrency! You either get all
+<li>It's about handling crashes/faults, not about concurrency! You either get all
 or no parts of a transaction</li>
 </ul>
 
@@ -656,7 +656,7 @@ or no parts of a transaction</li>
 </p>
 
 <p>
-Serializable isolation means that the effects of concurrent transactions is as
+Serializable isolation means that the effects of concurrent transactions are as
 though all transactions were performed in a serial (one after the other)
 fashion. Each transaction feels as if it had the whole database for itself.
 </p>
@@ -686,7 +686,7 @@ transactions do not interfere.</li>
 <li>Can prevent Write Skew</li>
 <li>Some implementations use two-phase-locking (not two-phase-commit!), which
 use shared locks. This can be problematic, as analytical queries lock the
-whole databases.</li>
+whole database.</li>
 <li>Other solutions (which don't use shared locks) are H-Store and Serializable
 Snapshot Isolation</li>
 </ul></li>
@@ -731,7 +731,7 @@ to change them</li>
 <li>Shared mutable state is <b>a complete nightmare</b> and should only be used for
 systems programming. The smartest people get this wrong all the time
 <ul class="org-ul">
-<li>A cache is one the hardest problems in computer science. Do you <b>really</b>
+<li>A cache is one of the hardest problems in computer science. Do you <b>really</b>
 want to implement it yourself?</li>
 <li>Embrace append-only, single writer, and shared nothing designs</li>
 </ul></li>
@@ -743,7 +743,7 @@ Remote Procedure Calls do not work</li>
 make them work together. If you don't understand SQL, please do not use a
 database</li>
 <li>"The purpose of abstraction is not to be vague, but to create a new semantic
-level in which one can absolutely precise" - Dijkstra</li>
+level in which one can be absolutely precise" - Dijkstra</li>
 <li>Think in terms of transformation and flow of data - not code!</li>
 <li>Farley's second law: "As soon as you realize that most people don't know what
 they are doing the world makes a lot more sense"</li>
@@ -805,10 +805,10 @@ Coding advice:
 <li>Store timestamps as UTC together with a time zone</li>
 <li>Do not store start/end timestamps. Instead, store a start timestamp together
 with a duration. This makes it much easier to deal with events such as
-day-light saving</li>
-<li>Don't always mock out your database layer. The conversation of dates (which
-can depend on the time zone of your database <b>and</b> on the time zone of your
-operating system) will hunt you down</li>
+daylight saving</li>
+<li>Don't always mock out your database layer. The conversion of dates (which can
+depend on the time zone of your database <b>and</b> on the time zone of your
+operating system) will haunt you</li>
 <li>Make date ranges <b>inclusive</b> from and <b>exclusive</b> to (start &lt;= value &lt;
 end)</li>
 </ul>
@@ -874,7 +874,7 @@ proportional to the measured error)</li>
 <p>
 Using open loops is scary. The system cannot detect a problem. Chaos engineering
 and observability are fine practices to find open loops. Open loop systems tend
-to be imperative (do this, do that), while closed loop system tend to be
+to be imperative (do this, do that), while closed loop systems tend to be
 declarative (please get the system into my defined desired state).
 </p>
 
@@ -895,7 +895,7 @@ LIFO queues might be a good idea, as they will prioritize new information.
 </p>
 
 <p>
-Implementing edge triggered systems imply, that you have solved the "deliver
+Implementing edge triggered systems implies, that you have solved the "deliver
 just once" problem. Level triggered (and idempotent) systems seem to be a
 simpler solution.
 </p>
@@ -928,7 +928,7 @@ Let's have a look at a 3ghz CPU and different access times:
 </ul>
 
 <p>
-All these values seem "low enough", but let's but them into perspective using a
+All these values seem "low enough", but let's put them into perspective using a
 1 Hertz CPU:
 </p>
 
@@ -955,7 +955,7 @@ Found on <a href="https://www.youtube.com/watch?v=MCZ3YgeEUPg">YouTube</a>.
 <li>Design is taking things apart so you can put them back together</li>
 <li>An instrument is a tool for an expert</li>
 <li>You learn an instrument by playing the actual instrument. There is no real
-alternative. This means, that you are using an experts tool while being a
+alternative. This means, that you are using an expert's tool while being a
 novice. But you won't be a novice for long</li>
 <li>An instrument is (for the most part) very simple. It is made to work in a very
 specific way. Composers can use several instruments to create a predictable
@@ -1018,7 +1018,7 @@ stick to our point of view, even in the face of evidence which supports a
 different point</li>
 <li><b>Cognitive dissonance:</b> We have a hard time to keep two contradicting ideas
 in our head</li>
-<li><b>Naive realism:</b> We believe that we are rational and that a disagreeing part
+<li><b>Naive realism:</b> We believe that we are rational and that a disagreeing party
 will "see" if we present them "our facts"</li>
 </ul>
 
@@ -1033,7 +1033,7 @@ System 2 can only focus for about 50 minutes (max) before taking a break.
 
 <p>
 We use System 2 to learn something new. Over time, a certain skill moves to
-System 1 (e.g. walking, driving, or playing an instrument). After is has moved
+System 1 (e.g. walking, driving, or playing an instrument). After it has moved
 to System 1, interference from System 2 can hurt our performance by
 "overthinking".
 </p>
@@ -1077,10 +1077,10 @@ Found on <a href="https://www.youtube.com/watch?v=ddOGmao_cnA">YouTube</a>.
 </p>
 
 <ul class="org-ul">
-<li><b>Avoid rules:</b> Do not constraint people. We need good judgment</li>
-<li><b>People over Process:</b> The world is changing, while your process is lacking
+<li><b>Avoid rules:</b> Do not constrain people. We need good judgment</li>
+<li><b>People over Process:</b> The world is changing, while your process is lagging
 behind</li>
-<li><b>Context not Control:</b> You can't really good decisions if you do not
+<li><b>Context not Control:</b> You can't really make good decisions if you do not
 understand your environment. A manager knows less than the "people in the
 field"</li>
 <li><b>Freedom and Responsibility:</b> Have options and hold people responsible for
@@ -1160,7 +1160,7 @@ Found on <a href="https://www.youtube.com/watch?v=ODpq_6qcPIA">YouTube</a>.
 
 <ul class="org-ul">
 <li>The pandemic has created a very stressful environment</li>
-<li>Long periods of anxiety compromises our immune system</li>
+<li>Long periods of anxiety compromise our immune system</li>
 <li>What doesn't work:
 <ul class="org-ul">
 <li>Suppressing/denying a stressful situation</li>
@@ -1208,12 +1208,12 @@ user can manipulate data in an easy way</li>
 to a "public domain" (e.g. so that the customer can see the updated product
 catalog)</li>
 <li>Deletes in a "public domain" hide business intent. Why do you want to delete
-data? Do you really want to delete this product, or do intent to no longer
+data? Do you really want to delete this product, or do you intend to no longer
 sell this product?</li>
 <li>Systems like Amazon are a collaborative domain. Checking invariants is doomed
 to be full of race conditions. Example: A user adds a product to his shopping
 cart. An employee marks the same product as "not for sale". Depending on the
-timing of these requests, an invariance such as "a user cannot buy an item if
+timing of these requests, an invariant such as "a user cannot buy an item if
 it is not for sale" cannot hold.</li>
 <li>We need to deal with eventual consistency in the context of the business.
 Don't confuse this with technical eventual consistency (e.g. updating read
@@ -1255,7 +1255,7 @@ Found on <a href="https://www.youtube.com/watch?v=kr08zSnyU20">YouTube</a>.
 </p>
 
 <ul class="org-ul">
-<li>Job satisfaction is the biggest indicator for organization performance</li>
+<li>Job satisfaction is the biggest indicator for organizational performance</li>
 <li>IT companies with high throughput perform better in terms of stability</li>
 </ul>
 </div>
@@ -1278,8 +1278,8 @@ systems have bugs too</li>
 analysis tools found bugs when inspecting code bases such as Git, Postgres</li>
 <li>Sqlite is a rather stable way to interact with the file system</li>
 <li>Different file systems have different behavior when dealing with errors</li>
-<li>SSDs need ECC (error correcting codes) not be "better", but rather to work at
-all</li>
+<li>SSDs need ECC (error correcting codes) not to be "better", but rather to work
+at all</li>
 <li>Computers don't work</li>
 </ul>
 </div>
@@ -1310,7 +1310,7 @@ you're moving slower</li>
 <li>Teams that invest in each other achieve more</li>
 <li>Change is expensive! Fail fast</li>
 <li>When given a hard deadline, work from the basis that everything is going to
-failure
+fail
 <ul class="org-ul">
 <li>Plan for failure</li>
 <li>Plan to fail cheaply</li>
@@ -1363,7 +1363,7 @@ Found on <a href="https://www.youtube.com/watch?v=1wzedZcSmKY">YouTube</a>.
 <ul class="org-ul">
 <li>In times like COVID we cannot even remember what day it is. How can we then
 have a meaningful discussion (retrospective) about a long project?</li>
-<li>Continuous retrospectives: Hang up a timeline and add sticky notes through out
+<li>Continuous retrospectives: Hang up a timeline and add sticky notes throughout
 the day. Capture ideas, questions, concerns, events, problems, success,
 failure</li>
 <li>Spend the last 15 minutes writing about, reflecting on lessons learned that
@@ -1432,7 +1432,7 @@ Found on <a href="https://www.infoq.com/presentations/Value-Identity-State-Rich-
 <li>Might not be atomic (e.g. long)</li>
 <li>Need locks or volatile keywords</li>
 </ul></li>
-<li>Identity: An entity we associate with a series of relates values over time
+<li>Identity: An entity we associate with a series of related values over time
 <ul class="org-ul">
 <li>Can be a composite (e.g. the members of a sports team might change, but we
 still consider it to be the same sports team)</li>
@@ -1529,7 +1529,7 @@ Found on <a href="https://www.youtube.com/watch?v=SFKR5rZBu-8">YouTube</a>.
 <li>A paradigm/architecture which is commonly used in the game industry</li>
 <li>ECS separate data and logic
 <ul class="org-ul">
-<li>Entities have IDs. They are similar to primary keys and are used to identity
+<li>Entities have IDs. They are similar to primary keys and are used to identify
 everything. Examples: camera, tree, player, enemy, particle</li>
 <li>Components have data. Components are used as an alternative to hierarchies.
 So ECS favor composition over inheritance. Examples: Position component,
@@ -1547,7 +1547,7 @@ reducing cache misses. These designs can be compared to an in-memory database</l
 <li>No hierarchy</li>
 <li>Have similar advantages as microservices and functional programming</li>
 </ul></li>
-<li>Weakness
+<li>Weaknesses
 <ul class="org-ul">
 <li>More code upfront</li>
 <li>Hard to keep everything in your head</li>
@@ -1629,7 +1629,7 @@ Found on <a href="https://www.youtube.com/watch?v=KClAPipnKqw">YouTube</a>.
 <ul class="org-ul">
 <li>Glue work
 <ul class="org-ul">
-<li>is work that makes the whole teams better</li>
+<li>is work that makes the whole team better</li>
 <li>is expected when you are senior</li>
 <li>and risky when you are not</li>
 <li>(people might not be rewarded for it)</li>
@@ -1739,18 +1739,17 @@ Found on <a href="https://www.youtube.com/watch?v=GnK_n9Udhhs">YouTube</a>.
 </p>
 
 <ul class="org-ul">
+<li>A real road map contains several different ways to reach a specific goal</li>
 <li>Typical software road maps are better described as tunnels, since these "maps"
 typically only contain a single road/approach</li>
-<li>A real road map contains several different ways to reach a specific goals</li>
 <li>Before the invention of GPS a long trip involved a lot of upfront planning</li>
 <li>A GPS eliminates this upfront planning by recalculating potential routes
-depending on-the-fly (e.g. in case of heavy traffic or an accident)</li>
-<li>Shipping small increments are the equivalent to a GPS recalculation process.
-We can use fast feedback to decide how to change our route (by using a road
-map)</li>
+on-the-fly (e.g. in case of heavy traffic or an accident)</li>
+<li>Shipping small increments is the equivalent to a GPS recalculation process. We
+can use fast feedback to decide how to change our route (by using a road map)</li>
 <li>Software projects typically do not have a specific destination. Most of the
 time the "real" destination arises while we are developing something new</li>
-<li>People measure what's easy, not was is important</li>
+<li>People measure what's easy, not what is important</li>
 <li>Story points, time estimates or bug counts are negative metrics. They tell you
 when something is wrong, but they cannot tell you if everything is alright.
 "Zero bugs" could mean "great quality" but it could also mean "no or poor
@@ -1778,7 +1777,7 @@ slightly different name (e.g. <code>coreenv</code> and <code>core-env</code>)</l
 instead of just using <code>some-package</code>)</li>
 <li>You not only want to know which packages (and their versions) you are using.
 You also want to know where you got these packages from</li>
-<li>Protect yourself using software composition analysis (AST or DAST -
+<li>Protect yourself using software composition analysis (SAST or DAST -
 Static/Dynamic Application Security Testing)</li>
 <li>Package manager scanners: WhiteSource, BlackDuck, GitHub Dependabot, snyk.io</li>
 <li>You can use CVE databases to check that your packages do not contain known
@@ -1834,8 +1833,8 @@ Found on <a href="https://www.youtube.com/watch?v=3ZP98stDUf0">YouTube</a>.
 
 <ul class="org-ul">
 <li>Complexity is change</li>
-<li>It's not surprising that your system sometimes fail. What is surprising that
-it ever works at all</li>
+<li>It's not surprising that your system sometimes fails. What is surprising is
+that it ever works at all</li>
 <li>You build systems differently when you expect them to fail</li>
 <li>Failure is normal. Failed state is the normal state</li>
 <li>You need to build an organization that is able to recover from failure</li>
@@ -1988,7 +1987,7 @@ to explain notation</li>
 <li>Diagrams as code 1.0 is a nice way to create version controlled diagrams</li>
 <li>Diagrams as code 2.0 describes an overall model of your architecture which can
 then be used to create one or more views (diagrams as code 1.0)</li>
-<li>Simon was created open source tooling to describe an architecture model using
+<li>Simon has created open source tooling to describe an architecture model using
 the <a href="https://github.com/structurizr/dsl">Structurizr DSL</a></li>
 </ul>
 </div>
@@ -2129,7 +2128,7 @@ Found on <a href="https://www.youtube.com/watch?v=0wcUG2EV-7E">YouTube</a>.
 <li>an NKP analysis
 <ul class="org-ul">
 <li>N: the amount of components</li>
-<li>K: the amount of connections between components. More connections leads to
+<li>K: the amount of connections between components. More connections lead to
 more chaos</li>
 <li>P: a bias between connections. A higher bias reduces chaos</li>
 </ul></li>
@@ -2139,7 +2138,7 @@ single attractor, which is a mistake</li>
 <li>A good start: "What if a giant laser lizard burns down our city? What's your
 residue?"</li>
 <li>A matrix which maps components and stressors can help you to identify
-non-function requirements. It shows you hidden coupling and weak spots</li>
+non-functional requirements. It shows you hidden coupling and weak spots</li>
 <li>The presenter also shows a concrete example using the architecture of a
 business around charging electric cars</li>
 </ul>
@@ -2155,14 +2154,13 @@ Found on <a href="https://www.youtube.com/watch?v=LLEXAdO3X1o">YouTube</a>.
 
 <ul class="org-ul">
 <li>Some organizations seem to believe that feature work and technical work are
-mutual exclusive and that they can choose to focus on either. Features are
+mutually exclusive and that they can choose to focus on either. Features are
 made of software. This sounds obvious and trivial, but just highlights that
 technical and feature work are deeply linked. There is no choice</li>
 <li>The agile manifesto mentions that technical excellence enhances agility</li>
 <li>Architecture represents significant design decisions, where significant is
-measured by cost of change. You are dealing with software, you can deal
-whatever you want. To interesting question is how fast/cheap can you do a
-change?</li>
+measured by cost of change. You are dealing with software, you can do whatever
+you want. The interesting question is how fast/cheap can you do a change?</li>
 <li>Technical neglect is the cause of technical debt</li>
 </ul>
 </div>
@@ -2283,7 +2281,7 @@ taught</li>
 <ul class="org-ul">
 <li>What is the power of the technology?</li>
 <li>What limitation does the technology diminish</li>
-<li>Which rules enables us to manage this limitation?</li>
+<li>Which rules enable us to manage this limitation?</li>
 <li>Which new rules will we need?</li>
 </ul></li>
 <li>Modern alternative to Scrum
@@ -2312,7 +2310,7 @@ Found on <a href="https://www.youtube.com/watch?v=IvWr29afDF8">YouTube</a>.
 </ul></li>
 <li>They redesigned their firmware development process and invested in continuous
 integration and automated tests. They even built a simulator</li>
-<li>In 2011 the activity accounting showed that their innovation capacity has
+<li>In 2011 the activity accounting showed that their innovation capacity had
 improved by a factor of eight. The overall time investment for planning and
 product support decreased
 <ul class="org-ul">
@@ -2435,7 +2433,7 @@ Found on <a href="https://www.youtube.com/watch?v=zi0rHwfiX1Q">YouTube</a>.
 
 <ul class="org-ul">
 <li>Property based testing: find more bugs with less effort</li>
-<li>AUTOSAR theory: car manufactures can buy code from different providers and
+<li>AUTOSAR theory: car manufacturers can buy code from different providers and
 have them work together seamlessly</li>
 <li>AUTOSAR reality: Nope, the processes can't talk to each other</li>
 <li>Are you having a bug that only shows up every couple of months? That smells
@@ -2454,7 +2452,7 @@ Found on <a href="https://www.youtube.com/watch?v=YruzQgWdv48">YouTube</a>.
 <ul class="org-ul">
 <li>In the real world "legacy" is a good thing</li>
 <li>In software "legacy" has this bad taste</li>
-<li>Micheal Feathers on how to create legacy software: fear, stasis, difficult to
+<li>Michael Feathers on how to create legacy software: fear, stasis, difficult to
 change</li>
 </ul>
 </div>
@@ -2515,7 +2513,7 @@ Found on <a href="https://www.youtube.com/watch?v=hxXmTnb3mFU">YouTube</a>.
 </p>
 
 <ul class="org-ul">
-<li>Agile has came to mean "half of scrum doing badly and using Jira"</li>
+<li>Agile has come to mean "half of scrum done badly and using Jira"</li>
 <li>The word "Agile" has changed over the time</li>
 <li>Scrum started as a wrapper around Extreme Programming</li>
 <li>Martin Fowler: SAFe is Shitty Agile For Enterprise</li>
@@ -2534,7 +2532,7 @@ Found on <a href="https://www.youtube.com/watch?v=65YhzYSL5Hw">YouTube</a>.
 </p>
 
 <ul class="org-ul">
-<li>His mission: make geeks feel save in the world</li>
+<li>His mission: make geeks feel safe in the world</li>
 <li>Extreme programming's foundation: communication, feedback, courage and respect</li>
 <li>Some organizations value the opposite of these factors</li>
 <li>Use 50% of your time to help other people, deal with interruptions or deal
@@ -2580,7 +2578,8 @@ edges</li>
 <li>"Good design": pure functions (deterministic functions that have input and
 output without side effects)</li>
 <li>"Bad design": anything that uses I/O</li>
-<li><a href="https://www.youtube.com/watch?v=yTkzNHF6rMs">Garry Burnhardt</a> coined the term "Functional Core, Imperative Shell"</li>
+<li><a href="https://www.youtube.com/watch?v=yTkzNHF6rMs">Gary Bernhardt</a> coined the
+term "Functional Core, Imperative Shell"</li>
 <li>This model doesn't fit well with heavy ORMs or a unit of work pattern</li>
 <li>In rare cases you might need to do: I/O, pure logic, I/O, pure logic, I/O</li>
 <li>Don't mock classes if they are pure</li>
@@ -2628,7 +2627,7 @@ Found on <a href="https://www.youtube.com/watch?v=SOz66dcsuT8">YouTube</a>.
 </p>
 
 <ul class="org-ul">
-<li>A good type system let's you describe things, relationships and context</li>
+<li>A good type system lets you describe things, relationships and context</li>
 <li>Most languages have "and" types (e.g. records) and "or" types (e.g. enums) but
 only a few languages let you mix and match these types together (e.g. unions).</li>
 <li>Create functions with specific types (e.g. <code>string -&gt; string</code> is very vague)</li>
@@ -2681,7 +2680,7 @@ Found on <a href="https://www.youtube.com/watch?v=9viBYAm-JqA">YouTube</a>.
 <li>TDD is its own habit
 <ul class="org-ul">
 <li>Red, green, refactor</li>
-<li>Running tests might give unexpected results. You want to find out what why
+<li>Running tests might give unexpected results. You want to find out why
 your expectations weren't met</li>
 </ul></li>
 <li>Our brains work on open loops
@@ -2703,7 +2702,7 @@ Found on <a href="https://www.youtube.com/watch?v=yKgfk8lTQuE">YouTube</a>.
 <ul class="org-ul">
 <li>This is honestly one of the most entertaining conference talks I've seen. Well
 done!</li>
-<li>What is the upper limit (transactions per second) on Postgres based on it's
+<li>What is the upper limit (transactions per second) on Postgres based on its
 interface (client side locking)</li>
 <li>What performance characteristics would different interfaces have?</li>
 <li>Even the biggest cloud offerings can't outrun Amdahl's law</li>

@@ -40,8 +40,8 @@ use cases that I actually need.
 <h2 id="example"><a href="#example">Example</a></h2>
 <div class="outline-text-2" id="text-example">
 <p>
-One of Chunkyard's command is <code>store</code>, which is used to create a snapshot/backup
-of a set of directories and/or files:
+One of Chunkyard's commands is <code>store</code>, which is used to create a
+snapshot/backup of a set of directories and/or files:
 </p>
 
 <div class="org-src-container">
@@ -274,7 +274,7 @@ this:
 </div>
 
 <p>
-There are few things to note in the above snippet:
+There are a few things to note in the above snippet:
 </p>
 
 <ul class="org-ul">
@@ -295,10 +295,10 @@ parsing operation fails</li>
 <h2 id="handling"><a href="#handling">Handling</a></h2>
 <div class="outline-text-2" id="text-handling">
 <p>
-The final part of this side-project is to perform the intend behind a command.
+The final part of this side-project is to perform the intent behind a command.
 In the beginning I wanted to solve this problem using a visitor pattern, but
 since I wanted the parsing code to be reusable between projects, I was not able
-pull this off. Instead I have settled on the following snippet:
+to pull this off. Instead I have settled on the following snippet:
 </p>
 
 <div class="org-src-container">
@@ -348,7 +348,7 @@ public static class Program
 And we are done! While my own implementation is not as neat or feature rich as
 other solutions, I am happy with what I have created. A CLI parser is a much
 easier problem than writing a parser for your own language, but it still gave me
-plenty opportunities to experiment and learn.
+plenty of opportunities to experiment and learn.
 </p>
 </div>
 </div>
