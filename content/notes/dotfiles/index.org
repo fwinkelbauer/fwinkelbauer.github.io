@@ -88,31 +88,36 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
 :END:
 
 #+begin_src emacs-lisp :tangle "~/.config/emacs/init.el"
-(setq use-short-answers t
-      make-backup-files nil
-      auto-save-default nil
-      create-lockfiles nil
-      visible-bell t
-      inhibit-startup-message t
-      initial-scratch-message nil
-      sentence-end-double-space nil
-      require-final-newline t
-      uniquify-buffer-name-style 'forward)
-
-(setopt fill-column 80
-        indent-tabs-mode nil)
-
-(menu-bar-mode -1)
-(tool-bar-mode -1)
-(scroll-bar-mode -1)
-(blink-cursor-mode -1)
-(global-auto-revert-mode t)
-(delete-selection-mode t)
-(column-number-mode t)
-(pixel-scroll-precision-mode t)
-(add-hook 'window-setup-hook 'toggle-frame-maximized)
-(add-hook 'before-save-hook 'delete-trailing-whitespace)
-(set-face-attribute 'default nil :family "JetBrains Mono" :height 120)
+(use-package emacs
+  :hook ((window-setup . toggle-frame-maximized)
+         (before-save . delete-trailing-whitespace))
+  :bind (("C-x f" . find-file)
+         ("C-x k" . kill-current-buffer)
+         ("C-z"   . undo))
+  :custom
+  (use-short-answers t)
+  (make-backup-files nil)
+  (auto-save-default nil)
+  (create-lockfiles nil)
+  (visible-bell t)
+  (inhibit-startup-message t)
+  (initial-scratch-message nil)
+  (sentence-end-double-space nil)
+  (require-final-newline t)
+  (uniquify-buffer-name-style 'forward)
+  (fill-column 80)
+  (indent-tabs-mode nil)
+  :config
+  (menu-bar-mode -1)
+  (tool-bar-mode -1)
+  (scroll-bar-mode -1)
+  (blink-cursor-mode -1)
+  (global-auto-revert-mode t)
+  (delete-selection-mode t)
+  (column-number-mode t)
+  (pixel-scroll-precision-mode t)
+  (fido-vertical-mode t)
+  (set-face-attribute 'default nil :family "JetBrains Mono" :height 120))
 
 (use-package org
   :hook (org-mode . (lambda () (electric-indent-local-mode -1)))
@@ -182,27 +187,6 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
   :custom
   (magit-display-buffer-function 'magit-display-buffer-same-window-except-diff-v1)
   (magit-repository-directories '(("~/Projects" . 1))))
-
-(use-package vertico
-  :ensure t
-  :config
-  (vertico-mode)
-  (keymap-set vertico-map "DEL" 'vertico-directory-delete-char))
-
-(use-package orderless
-  :ensure t
-  :custom
-  (completion-styles '(orderless basic))
-  (completion-category-overrides '((file (styles partial-completion)))))
-
-(use-package consult
-  :ensure t
-  :bind (("C-x f" . find-file)
-         ("C-x b" . consult-buffer)
-         ("C-x k" . kill-current-buffer)
-         ("C-c s" . consult-line)
-         ("M-g g" . consult-goto-line)
-         ("C-z" . undo)))
 
 (use-package modus-themes
   :ensure t
