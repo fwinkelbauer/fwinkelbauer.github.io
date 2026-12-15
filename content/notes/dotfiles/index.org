@@ -158,8 +158,6 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
                             (holiday-fixed 1 6 "Heilige Drei Könige (frei)")
                             (holiday-fixed 2 14 "Valentinstag")
                             (holiday-easter-etc 1 "Ostermontag (frei)")
-                            (holiday-easter-etc -46 "Aschermittwoch")
-                            (holiday-easter-etc -2 "Karfreitag")
                             (holiday-fixed 5 1 "Österreichischer Staatsfeiertag (frei)")
                             (holiday-easter-etc 39 "Christi Himmelfahrt (frei)")
                             (holiday-easter-etc 50 "Pfingstmontag (frei)")
@@ -172,7 +170,8 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
                             (holiday-fixed 12 8 "Maria Empfängnis (frei)")
                             (holiday-fixed 12 24 "Heiliger Abend")
                             (holiday-fixed 12 25 "Erster Weihnachtstag (frei)")
-                            (holiday-fixed 12 26 "Zweiter Weihnachtstag (frei)"))
+                            (holiday-fixed 12 26 "Zweiter Weihnachtstag (frei)")
+                            (holiday-fixed 12 31 "Silvester"))
         parse-time-weekdays '(("so" . 0) ("mo" . 1) ("di" . 2) ("mi" . 3) ("do" . 4) ("fr" . 5) ("sa" . 6)))
 
   (defun fw/org-overview ()
