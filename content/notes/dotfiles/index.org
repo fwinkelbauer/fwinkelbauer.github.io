@@ -187,6 +187,30 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
   (magit-display-buffer-function 'magit-display-buffer-same-window-except-diff-v1)
   (magit-repository-directories '(("~/Projects" . 1))))
 
+(use-package elfeed
+  :ensure t
+  :bind (("C-c e" . elfeed))
+  :custom
+  (browse-url-browser-function 'browse-url-firefox)
+  (browse-url-firefox-arguments '("--private-window"))
+  (elfeed-feeds
+   '("https://nullprogram.com/feed/"
+     "https://drewdevault.com/blog/index.xml"
+     "https://michael.stapelberg.ch/feed.xml"
+     "https://tonsky.me/atom.xml"
+     "https://matklad.github.io/feed.xml"
+     "https://blog.ploeh.dk/atom.xml"
+     "https://blog.zsa.io/posts.rss"
+     "https://people.zsa.io/rss.xml"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UCTdw38Cw6jcm0atBPA39a0Q"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UCs_tLP3AiwYKwdUHpltJPuA"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UC3PGn-hQdbtRiqxZK9XBGqQ"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UCG1ZWXe9BPCyq7Ua0hd9qwg"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UC6dKynwWVCYOcyllwU8aAaA"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UC-0fWjosItIOD4ThhS6oyfA"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UC3TlyQ3h6lC_jSWust2leGg"
+     "https://www.youtube.com/feeds/videos.xml?channel_id=UCgyxhwKAtiCREPVlOiamVZg")))
+
 (use-package modus-themes
   :ensure t
   :config
