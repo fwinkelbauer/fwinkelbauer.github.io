@@ -117,7 +117,8 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
   (column-number-mode t)
   (pixel-scroll-precision-mode t)
   (fido-vertical-mode t)
-  (set-face-attribute 'default nil :family "JetBrains Mono" :height 120))
+  (set-face-attribute 'default nil :family "JetBrains Mono" :height 120)
+  (load-theme 'modus-operandi-tinted t))
 
 (use-package org
   :hook (org-mode . (lambda () (electric-indent-local-mode -1)))
@@ -201,7 +202,6 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
      "https://matklad.github.io/feed.xml"
      "https://blog.ploeh.dk/atom.xml"
      "https://blog.zsa.io/posts.rss"
-     "https://people.zsa.io/rss.xml"
      "https://www.youtube.com/feeds/videos.xml?channel_id=UCTdw38Cw6jcm0atBPA39a0Q"
      "https://www.youtube.com/feeds/videos.xml?channel_id=UCs_tLP3AiwYKwdUHpltJPuA"
      "https://www.youtube.com/feeds/videos.xml?channel_id=UC3PGn-hQdbtRiqxZK9XBGqQ"
@@ -210,9 +210,4 @@ find ~/Downloads -name 'meinElba*3_suche.csv' -exec bash -c 'homebank "$0" Max' 
      "https://www.youtube.com/feeds/videos.xml?channel_id=UC-0fWjosItIOD4ThhS6oyfA"
      "https://www.youtube.com/feeds/videos.xml?channel_id=UC3TlyQ3h6lC_jSWust2leGg"
      "https://www.youtube.com/feeds/videos.xml?channel_id=UCgyxhwKAtiCREPVlOiamVZg")))
-
-(use-package modus-themes
-  :ensure t
-  :config
-  (load-theme 'modus-operandi-tinted t))
 #+end_src
